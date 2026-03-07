@@ -1,6 +1,5 @@
 CREATE TABLE matches (
     match_id            INT,
-    competition_id      INT,
     competition_code    VARCHAR(5),
     season              INT,
     matchday            INT,
@@ -8,8 +7,8 @@ CREATE TABLE matches (
     home_team_id        INT,
     away_team_id        INT,
     winner              VARCHAR(9),
-    home_goals          INT,
-    away_goals          INT,
+    home_score          INT,
+    away_score          INT,
     PRIMARY KEY (match_id)
 );
 
